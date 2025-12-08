@@ -160,3 +160,25 @@ footer {
     border-radius: 10px;
     object-fit: cover;
 }
+
+/* About section two-column layout */
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;  /* <-- center text vertically with image */
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.about-text {
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+.about-image {
+    flex: 1 1 300px;
+    max-width: 400px;
+    text-align: center;
+}
+
