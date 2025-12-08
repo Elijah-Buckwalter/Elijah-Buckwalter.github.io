@@ -213,3 +213,14 @@ footer {
 .contact-box a:hover {
     color: #f4c20d;
 }
+
+.logo a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem; /* match nav links */
+}
+
+.logo a:hover {
+    color: #f4c20d;
+}
