@@ -168,7 +168,7 @@ footer {
     color: #f4c20d;
 }
 
-.about-image {
+/* .about-image {
     flex: 1 1 300px;
     max-width: 400px;
     text-align: center;
@@ -178,12 +178,29 @@ footer {
     width: 100%;
     border-radius: 10px;
     object-fit: cover;
+} */
+
+.about-image {
+    flex: 1 1 300px;
+    max-width: 600px;           /* container limits overall width */
+    text-align: center;
+    display: flex;
+    gap: 10px;                  /* space between images */
+    justify-content: center;    /* center images horizontally */
+}
+
+.about-image img {
+    flex: 1 1 0;                /* images share space equally */
+    max-width: 290px;           /* prevent them from getting too large */
+    height: auto;               /* maintain aspect ratio */
+    border-radius: 10px;
+    object-fit: cover;
 }
 
 
 /* Contact section with background image */
 #contact {
-    background: url('Columbus-Skyline.jpg') no-repeat center center;
+    background: url('assets/Columbus-Skyline.jpg') no-repeat center center;
     background-size: cover;  /* make sure it covers the section */
     padding: 6rem 1rem;
     position: relative;
@@ -223,4 +240,46 @@ footer {
 
 .logo a:hover {
     color: #f4c20d;
+}
+
+
+
+
+
+
+
+
+/* Associates list */
+.associates-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;                   /* no extra margin, parent container handles centering */
+    display: flex;               
+    flex-direction: column;      /* stack items vertically */
+    align-items: center;         /* center the whole block horizontally */
+    gap: 1.5rem;                 /* vertical spacing between items */
+}
+
+.associates-list li {
+    display: inline-flex;        /* keep image + name together */
+    align-items: center;         /* vertical alignment */
+    gap: 20px;                   /* horizontal space between image and text */
+}
+
+.associates-list a {
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2rem;           /* slightly bigger link text */
+}
+
+.associates-list a:hover {
+    color: #f4c20d;
+}
+
+.associates-list img {
+    width: 100px;                /* image size */
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;          /* rounded corners */
 }
