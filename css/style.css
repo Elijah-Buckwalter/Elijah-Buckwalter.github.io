@@ -101,3 +101,5 @@ footer a{color:var(--muted)}
 .collab img{width:104px;height:104px;border-radius:50%;object-fit:cover;border:2px solid var(--line);background:var(--bg)}
 .collab a{font-weight:600;overflow-wrap:anywhere}
 .collab .role{font-size:.82rem;color:var(--muted);overflow-wrap:anywhere}
+
+.grid2{align-items:start}
