@@ -5,13 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Elijah Buckwalter · Machine Learning &amp; Computer Vision</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css" id="css-simple">
+<link rel="stylesheet" href="css/ruin.css" id="css-ruin" media="not all">
+<script>(function(){var r=false;try{r=localStorage.getItem('ruined')==='1'}catch(e){}document.getElementById('css-simple').media=r?'not all':'all';document.getElementById('css-ruin').media=r?'all':'not all'})()</script>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-<a class="brand" href="#about">EB<span> · Elijah Buckwalter</span></a>
+<div class="brand-group"><a class="brand" href="#about">EB<span> · Elijah Buckwalter</span></a>
+<button class="ruin-toggle" id="ruin-toggle" type="button" aria-pressed="false">✨ Ruin Everything</button></div>
 <nav aria-label="Main"><a href="#about" data-v="about">About</a><a href="#work" data-v="work">Work &amp; Projects</a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode"></button></nav>
 </div></header>
 
@@ -26,6 +29,7 @@
 <a class="btn fill" href="#work">View projects</a>
 <a class="btn" href="mailto:buckwalter.17@buckeyemail.osu.edu">Email me</a>
 <a class="btn" href="https://github.com/Elijah-Buckwalter" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://scholar.google.com/citations?user=nVUlIZ4AAAAJ&hl" target="_blank" rel="noopener">Google Scholar</a>
 </div></div></div>
 
 <div class="wrap">
@@ -118,7 +122,7 @@
 <p>Time-series forecasting of COVID-19 data.</p>
 <div class="links"><a href="https://github.com/Elijah-Buckwalter/Covid_Time_Series_Forcasting" target="_blank" rel="noopener">Source</a></div></article>
 <article class="card"><h3>Head_Pose_Detector</h3>
-<p>A project for estimating head pose not using any vision models.</p>
+<p>A My component of a Hackathon project for estimating head pose.</p>
 <div class="links"><a href="https://github.com/Elijah-Buckwalter/Head_Pose_Detector" target="_blank" rel="noopener">Source</a></div></article>
 </div></div>
 

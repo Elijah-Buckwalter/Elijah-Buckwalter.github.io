@@ -10,7 +10,8 @@ A static, dependency-free personal site (plain HTML, CSS and JS). Two views, swi
 ```
 .
 ├── index.html            # both views (About, Work & Projects)
-├── css/style.css         # all styling; dark is the default theme, light overrides live under [data-theme="light"]
+├── css/style.css         # default plain academic look
+├── css/ruin.css          # the "✨ Ruin Everything" look
 ├── js/main.js            # hash router (#about / #work), nav highlight, footer year
 ├── assets/images/        # photos (columbus-skyline, hocking-hills, skiing)
 ├── .nojekyll             # lets GitHub Pages serve the files as-is
@@ -38,8 +39,8 @@ All content lives in `index.html`. Search for the comment/section you need:
 | Publications | `#v-about`, `<ul class="pubs">` — copy an `<li class="card">` |
 | Projects | `#v-work`, inside the matching `<div class="proj">` — copy an `<article class="card">` |
 | Presentations | `#v-work`, `<ul class="talks">` — copy an `<li>` |
-| Photos | replace files in `assets/images/` (keep names, or update the paths in `index.html` and `css/style.css`) |
-| Colors / fonts | `:root` variables at the top of `css/style.css` |
+| Photos | replace files in `assets/images/` (keep names, or update the paths in `index.html` and `css/ruin.css`) |
+| Colors / fonts | `:root` variables at the top of `css/style.css` and `css/ruin.css` |
 
 Keep photos under ~500 KB each (resize to ~1800 px wide for the hero, ~900 px for others).
 

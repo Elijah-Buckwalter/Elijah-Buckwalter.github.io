@@ -18,5 +18,14 @@
     paint();
   });
   paint();
+  var rb=document.getElementById('ruin-toggle'),simple=document.getElementById('css-simple'),ruin=document.getElementById('css-ruin');
+  rb.setAttribute('aria-pressed',String(ruin.media==='all'));
+  rb.addEventListener('click',function(){
+    var on=ruin.media!=='all';
+    ruin.media=on?'all':'not all';
+    simple.media=on?'not all':'all';
+    rb.setAttribute('aria-pressed',String(on));
+    try{localStorage.setItem('ruined',on?'1':'0')}catch(e){}
+  });
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
